@@ -1,5 +1,7 @@
 <?php
 require_once __DIR__ . '/../config/db.php';
+require_once __DIR__ . '/../config/auth.php';
+requireAdminLogin('../login.php');
 
 $mahasiswaList = $pdo->query("SELECT NIM, Nama_Mahasiswa, Program_Studi, Angkatan FROM Mahasiswa ORDER BY NIM")->fetchAll();
 $kegiatanList  = $pdo->query("SELECT ID_Kegiatan, Nama_Kegiatan, Tanggal_Mulai FROM Kegiatan ORDER BY Tanggal_Mulai, Nama_Kegiatan")->fetchAll();

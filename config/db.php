@@ -1,9 +1,13 @@
 <?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
 $host = 'localhost';
 $port = '5432';
 $dbname = 'sim_kema';
 $user = 'postgres';
-$password = 'farizk303';
+$password = 'farizk303'; // Sesuaikan dengan password PostgreSQL lokal Anda
 
 $dsn = "pgsql:host={$host};port={$port};dbname={$dbname}";
 

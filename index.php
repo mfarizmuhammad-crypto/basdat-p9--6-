@@ -1,5 +1,7 @@
 <?php
 require_once __DIR__ . '/config/db.php';
+require_once __DIR__ . '/config/auth.php';
+requireAdminLogin('login.php');
 require_once __DIR__ . '/layout/header.php';
 
 $totalPendaftaran = (int)$pdo->query("SELECT COUNT(*) FROM Pendaftaran")->fetchColumn();
@@ -13,7 +15,7 @@ $totalHadir       = (int)$pdo->query("SELECT COUNT(*) FROM Kehadiran WHERE Statu
     <p>
         Aplikasi ini mengelola pendaftaran mahasiswa pada kegiatan kemahasiswaan (<code>Pendaftaran</code>)
         serta pencatatan kehadiran peserta per pertemuan (<code>Kehadiran</code>) yang terhubung ke data
-        <code>Mahasiswa</code> dan <code>Kegiatan</code>[cite: 3, 28, 35].
+        <code>Mahasiswa</code> dan <code>Kegiatan</code>.
     </p>
     <div class="grid">
         <div class="card">

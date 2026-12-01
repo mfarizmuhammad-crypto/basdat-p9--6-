@@ -1,5 +1,7 @@
 <?php
 require_once __DIR__ . '/../config/db.php';
+require_once __DIR__ . '/../config/auth.php';
+requireAdminLogin('../login.php');
 require_once __DIR__ . '/../layout/header.php';
 
 $sql = "

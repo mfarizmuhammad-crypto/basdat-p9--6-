@@ -1,5 +1,7 @@
 <?php
 require_once __DIR__ . '/../config/db.php';
+require_once __DIR__ . '/../config/auth.php';
+requireAdminLogin('../login.php');
 
 $pendaftaranList = $pdo->query("
     SELECT p.ID_Pendaftaran, m.NIM, m.Nama_Mahasiswa, k.Nama_Kegiatan

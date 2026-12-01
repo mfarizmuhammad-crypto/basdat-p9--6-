@@ -40,6 +40,7 @@ $baseUrl = '/sim_kema_crud'; // Sesuaikan jika folder berada di subdirektori ber
         <a href="<?= e($baseUrl) ?>/index.php">Beranda</a>
         <a href="<?= e($baseUrl) ?>/pendaftaran/index.php">Data Pendaftaran</a>
         <a href="<?= e($baseUrl) ?>/kehadiran/index.php">Data Kehadiran</a>
+        <a href="<?= e($baseUrl) ?>/logout.php" style="color:#fecaca;">Logout (<?= e($_SESSION['admin_username'] ?? 'admin') ?>)</a>
     </nav>
 </header>
 <main>

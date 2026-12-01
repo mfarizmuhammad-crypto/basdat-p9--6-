@@ -1,5 +1,7 @@
 <?php
 require_once __DIR__ . '/../config/db.php';
+require_once __DIR__ . '/../config/auth.php';
+requireAdminLogin('../login.php');
 
 $idPendaftaran = $_GET['id_pendaftaran'] ?? '';
 $pertemuanKe   = $_GET['pertemuan_ke'] ?? '';
